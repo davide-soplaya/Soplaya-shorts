@@ -188,8 +188,7 @@
       feedEl.innerHTML = '<div class="empty">Nessun video disponibile al momento.</div>';
       return;
     }
-    const handle = feed.channel?.handle || "";
-    items.forEach((it) => feedEl.append(slideFor(it, handle)));
+    items.forEach((it) => feedEl.append(slideFor(it, it.channelTitle || feed.channel?.handle || "")));
     renderMute();
 
     const io = new IntersectionObserver((entries) => {

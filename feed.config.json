@@ -1,0 +1,11 @@
+{
+  "feedSize": 10,
+  "keywords": ["ristorazione", "#horeca", "food cost ristorante", "chef ristorante", "gestione ristorante"],
+  "trustedChannels": ["@soplaya"],
+  "priorityChannels": ["@soplaya"],
+  "priorityMaxAgeDays": 7,
+  "maxAgeDays": 30,
+  "language": "it",
+  "regionCode": "IT",
+  "noRepeatDays": 30
+}
