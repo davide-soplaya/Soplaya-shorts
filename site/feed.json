@@ -1,5 +1,80 @@
 {
-  "channel": { "handle": "@soplaya" },
-  "updatedAt": null,
-  "items": []
+  "channel": {
+    "handle": "@soplaya",
+    "title": "Soplaya",
+    "id": "UCZSwIdUml0dRymv94m9LEdg"
+  },
+  "updatedAt": "2026-12-17T12:08:06.137Z",
+  "items": [
+    {
+      "id": "UXY_nusctjo",
+      "title": "Come alzare gli stipendi in ristorazione?",
+      "publishedAt": "2026-12-03T13:15:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/UXY_nusctjo/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/UXY_nusctjo"
+    },
+    {
+      "id": "7Gtg0HyyBmI",
+      "title": "Il ristorante è pieno, ma il guadagno è basso?",
+      "publishedAt": "2026-10-05T09:21:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/7Gtg0HyyBmI/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/7Gtg0HyyBmI"
+    },
+    {
+      "id": "wbspuIGlZZk",
+      "title": "Personale nella ristorazione: non basta trovarlo, bisogna saperlo trattenere",
+      "publishedAt": "2026-09-09T09:10:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/wbspuIGlZZk/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/wbspuIGlZZk"
+    },
+    {
+      "id": "q38EjLs0KK4",
+      "title": "Servizio vs Ospitalità",
+      "publishedAt": "2026-08-12T13:47:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/q38EjLs0KK4/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/q38EjLs0KK4"
+    },
+    {
+      "id": "KFFpABEGok0",
+      "title": "Ma il turismo sta rovinando la cucina italiana? #horeca #food #ristorante #ristorazione #chef",
+      "publishedAt": "2026-07-14T13:55:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/KFFpABEGok0/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/KFFpABEGok0"
+    },
+    {
+      "id": "vqyV7qbsG4o",
+      "title": "si può portare il cibo da casa al ristorante?",
+      "publishedAt": "2026-06-18T09:14:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/vqyV7qbsG4o/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/vqyV7qbsG4o"
+    },
+    {
+      "id": "YzHv7kep2U0",
+      "title": "Food cost: l'errore che il 90% dei ristoranti continua a fare #horeca #food #ristorante",
+      "publishedAt": "2026-05-28T09:06:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/YzHv7kep2U0/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/YzHv7kep2U0"
+    },
+    {
+      "id": "8RHJ6Xx7vx8",
+      "title": "Guerra e ristorazione",
+      "publishedAt": "2026-03-31T14:55:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/8RHJ6Xx7vx8/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/8RHJ6Xx7vx8"
+    },
+    {
+      "id": "-8LLc5aNZLE",
+      "title": "Asparagi Bianchi di Bibione",
+      "publishedAt": "2026-03-10T09:21:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/-8LLc5aNZLE/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/-8LLc5aNZLE"
+    },
+    {
+      "id": "lQiTxK02pFc",
+      "title": "Chiudere nei weekend?",
+      "publishedAt": "2026-03-03T16:49:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/lQiTxK02pFc/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/lQiTxK02pFc"
+    }
+  ]
 }
