@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-30T11:52:24.803Z",
+  "updatedAt": "2026-12-31T12:18:57.859Z",
   "items": [
-    {
-      "id": "V_a_IbZSbBQ",
-      "title": "Avere un ristorante oggi è diventato estremamente complicato.",
-      "channelTitle": "EAS Controllo di gestione per la ristorazione",
-      "channelId": "UCoYurl5Z2cwC6q4lI1FRpFA",
-      "publishedAt": "2026-12-29T14:45:37Z",
-      "views": 72,
-      "thumbnail": "https://i.ytimg.com/vi/V_a_IbZSbBQ/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/V_a_IbZSbBQ"
-    },
     {
       "id": "bD1cOMs495s",
       "title": "Quanto costa la Pizza Diavola fatta in Casa e al Ristorante? 🍕🌶️ #pizza #food",
       "channelTitle": "PlayMojito Foodie",
       "channelId": "UCuy7Pq0E6POgzNqFsY1-6EA",
       "publishedAt": "2026-12-14T17:42:23Z",
-      "views": 309033,
+      "views": 313584,
       "thumbnail": "https://i.ytimg.com/vi/bD1cOMs495s/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/bD1cOMs495s"
+    },
+    {
+      "id": "6cDRz7wS244",
+      "title": "Quanto guadagna davvero un piatto di pasta? #5",
+      "channelTitle": "Zecca",
+      "channelId": "UC0gEDPlBV2DNwfbkYnPFkjw",
+      "publishedAt": "2026-12-06T06:00:20Z",
+      "views": 5315,
+      "thumbnail": "https://i.ytimg.com/vi/6cDRz7wS244/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/6cDRz7wS244"
     },
     {
       "id": "4Q_OTuLDK20",
@@ -47,7 +47,7 @@
       "channelTitle": "Ce",
       "channelId": "UCEpfwFbrk3dJFY51YnnDbfg",
       "publishedAt": "2026-12-11T23:11:31Z",
-      "views": 1145,
+      "views": 1146,
       "thumbnail": "https://i.ytimg.com/vi/q0XSm_Uwmmc/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/q0XSm_Uwmmc"
     },
@@ -60,16 +60,6 @@
       "views": 985,
       "thumbnail": "https://i.ytimg.com/vi/AUnY4TIqAKE/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/AUnY4TIqAKE"
-    },
-    {
-      "id": "9QNYe1cwmH4",
-      "title": "Locale pieno ma in perdita? Il prime cost in 25 secondi",
-      "channelTitle": "BoostWiFi",
-      "channelId": "UCwtL52XVRZyg-NUgCyJsX5Q",
-      "publishedAt": "2026-12-14T08:24:09Z",
-      "views": 961,
-      "thumbnail": "https://i.ytimg.com/vi/9QNYe1cwmH4/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/9QNYe1cwmH4"
     },
     {
       "id": "yeUFmNlZlUw",
@@ -97,9 +87,19 @@
       "channelTitle": "RistoBusiness",
       "channelId": "UCOnkWxcwtIKICw6Xig6KpeA",
       "publishedAt": "2026-12-18T10:00:07Z",
-      "views": 192,
+      "views": 194,
       "thumbnail": "https://i.ytimg.com/vi/clt88rxj_1c/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/clt88rxj_1c"
+    },
+    {
+      "id": "OVK4ThuJ2MA",
+      "title": "Scopri il Kit Ristorazione e inizia a organizzare il tuo locale dal link in bio 👇🏼",
+      "channelTitle": "Fattura Per Tutti",
+      "channelId": "UCNW53E2-rO16w76j0zMVnAQ",
+      "publishedAt": "2026-12-15T10:05:37Z",
+      "views": 83,
+      "thumbnail": "https://i.ytimg.com/vi/OVK4ThuJ2MA/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/OVK4ThuJ2MA"
     }
   ]
 }
