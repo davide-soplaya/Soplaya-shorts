@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:48:38.703Z",
+  "updatedAt": "2027-01-02T11:29:47.525Z",
   "items": [
     {
       "id": "bD1cOMs495s",
@@ -7,9 +7,19 @@
       "channelTitle": "PlayMojito Foodie",
       "channelId": "UCuy7Pq0E6POgzNqFsY1-6EA",
       "publishedAt": "2026-12-14T17:42:23Z",
-      "views": 318315,
+      "views": 323255,
       "thumbnail": "https://i.ytimg.com/vi/bD1cOMs495s/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/bD1cOMs495s"
+    },
+    {
+      "id": "6cDRz7wS244",
+      "title": "Quanto guadagna davvero un piatto di pasta? #5",
+      "channelTitle": "Zecca",
+      "channelId": "UC0gEDPlBV2DNwfbkYnPFkjw",
+      "publishedAt": "2026-12-06T06:00:20Z",
+      "views": 5315,
+      "thumbnail": "https://i.ytimg.com/vi/6cDRz7wS244/hqdefault.jpg",
+      "url": "https://www.youtube.com/shorts/6cDRz7wS244"
     },
     {
       "id": "lwIzxxH9diU",
@@ -57,7 +67,7 @@
       "channelTitle": "Kappinoitalia",
       "channelId": "UCwlbRVwfCB-ft0XeTI_N1cg",
       "publishedAt": "2026-12-15T19:52:11Z",
-      "views": 295,
+      "views": 297,
       "thumbnail": "https://i.ytimg.com/vi/bYzoFLx2CDE/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/bYzoFLx2CDE"
     },
@@ -87,19 +97,9 @@
       "channelTitle": "Intraweb Milano",
       "channelId": "UCZ5OUQ2NKyNUafiBzOB5bIw",
       "publishedAt": "2026-12-15T17:00:24Z",
-      "views": 20,
+      "views": 21,
       "thumbnail": "https://i.ytimg.com/vi/-Ui-6v6p_FI/hqdefault.jpg",
       "url": "https://www.youtube.com/shorts/-Ui-6v6p_FI"
-    },
-    {
-      "id": "UXY_nusctjo",
-      "title": "Come alzare gli stipendi in ristorazione?",
-      "channelTitle": "Soplaya",
-      "channelId": "UCZSwIdUml0dRymv94m9LEdg",
-      "publishedAt": "2026-12-03T13:15:05Z",
-      "views": 3,
-      "thumbnail": "https://i.ytimg.com/vi/UXY_nusctjo/hqdefault.jpg",
-      "url": "https://www.youtube.com/shorts/UXY_nusctjo"
     }
   ]
 }
